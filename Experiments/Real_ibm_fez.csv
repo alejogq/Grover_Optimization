@@ -1,0 +1,2 @@
+Input,SV-Results,Grover,numB,numA,aux,B,A,R=B-A,Oracle-Bit,BackEnd,Final Depth,Tanspile Depth,All_Qubits,Counts
+00111010000,{np.str_('01101011000'): np.int64(1000)},0,101,110,0110,3,5,-2,0,ibm_fez,19,3576,0110,77
