@@ -1,0 +1,21 @@
+\documentclass[border=2px]{standalone}
+
+\usepackage[braket, qm]{qcircuit}
+\usepackage{graphicx}
+
+\begin{document}
+\scalebox{1.0}{{$\mathrm{global\,phase:\,} \mathrm{\pi}$}
+\Qcircuit @C=1.0em @R=0.2em @!R { \\
+	 	\nghost{{aux}_{0} :  } & \lstick{{aux}_{0} :  } & \qw & \ctrl{3} & \ctrl{1} & \qw & \qw & \qw \barrier[0em]{5} & \qw & \gate{\mathrm{H}} \barrier[0em]{5} & \qw & \gate{\mathrm{X}} & \ctrl{1} & \gate{\mathrm{X}} \barrier[0em]{5} & \qw & \gate{\mathrm{H}} & \meter & \qw & \qw & \qw & \qw & \qw & \qw & \qw\\
+	 	\nghost{{aux}_{1} :  } & \lstick{{aux}_{1} :  } & \qw & \qw & \targ & \qw & \targ & \ctrl{3} & \qw & \gate{\mathrm{H}} & \qw & \gate{\mathrm{X}} & \ctrl{1} & \gate{\mathrm{X}} & \qw & \gate{\mathrm{H}} & \qw & \meter & \qw & \qw & \qw & \qw & \qw & \qw\\
+	 	\nghost{{numA} :  } & \lstick{{numA} :  } & \gate{\mathrm{X}} & \qw & \qw & \ctrl{1} & \ctrl{-1} & \qw & \qw & \gate{\mathrm{H}} & \qw & \gate{\mathrm{X}} & \ctrl{1} & \gate{\mathrm{X}} & \qw & \gate{\mathrm{H}} & \qw & \qw & \meter & \qw & \qw & \qw & \qw & \qw\\
+	 	\nghost{{numB} :  } & \lstick{{numB} :  } & \qw & \targ & \ctrl{-2} & \targ & \ctrl{-1} & \qw & \qw & \gate{\mathrm{H}} & \qw & \gate{\mathrm{X}} & \ctrl{1} & \gate{\mathrm{X}} & \qw & \gate{\mathrm{H}} & \qw & \qw & \qw & \meter & \qw & \qw & \qw & \qw\\
+	 	\nghost{{ctrlQbit} :  } & \lstick{{ctrlQbit} :  } & \qw & \gate{\mathrm{X}} & \qw & \qw & \qw & \control\qw & \qw & \gate{\mathrm{H}} & \qw & \gate{\mathrm{X}} & \ctrl{1} & \gate{\mathrm{X}} & \qw & \gate{\mathrm{H}} & \qw & \qw & \qw & \qw & \qw & \meter & \qw & \qw\\
+	 	\nghost{{Grover} :  } & \lstick{{Grover} :  } & \qw & \qw & \qw & \qw & \qw & \qw & \qw & \gate{\mathrm{H}} & \qw & \gate{\mathrm{U_2}\,(\mathrm{-\pi,-\pi})} & \targ & \gate{\mathrm{U_2}\,(\mathrm{0,0})} & \qw & \gate{\mathrm{H}} & \qw & \qw & \qw & \qw & \meter & \qw & \qw & \qw\\
+	 	\nghost{\mathrm{{C-aux} :  }} & \lstick{\mathrm{{C-aux} :  }} & \lstick{/_{_{2}}} \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \dstick{_{_{\hspace{0.0em}0}}} \cw \ar @{<=} [-6,0] & \dstick{_{_{\hspace{0.0em}1}}} \cw \ar @{<=} [-5,0] & \cw & \cw & \cw & \cw & \cw & \cw\\
+	 	\nghost{\mathrm{{C-numA} :  }} & \lstick{\mathrm{{C-numA} :  }} & \lstick{/_{_{1}}} \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \dstick{_{_{\hspace{0.0em}0}}} \cw \ar @{<=} [-5,0] & \cw & \cw & \cw & \cw & \cw\\
+	 	\nghost{\mathrm{{C-numB} :  }} & \lstick{\mathrm{{C-numB} :  }} & \lstick{/_{_{1}}} \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \dstick{_{_{\hspace{0.0em}0}}} \cw \ar @{<=} [-5,0] & \cw & \cw & \cw & \cw\\
+	 	\nghost{\mathrm{{C-Grover} :  }} & \lstick{\mathrm{{C-Grover} :  }} & \lstick{/_{_{1}}} \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \dstick{_{_{\hspace{0.0em}0}}} \cw \ar @{<=} [-4,0] & \cw & \cw & \cw\\
+	 	\nghost{\mathrm{{C\_ctrlQbit} :  }} & \lstick{\mathrm{{C\_ctrlQbit} :  }} & \lstick{/_{_{1}}} \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \cw & \dstick{_{_{\hspace{0.0em}0}}} \cw \ar @{<=} [-6,0] & \cw & \cw\\
+\\ }}
+\end{document}
